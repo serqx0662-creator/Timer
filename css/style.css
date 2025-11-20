@@ -1,0 +1,47 @@
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0d1117;
+    font-family: "Roboto Mono", monospace;
+}
+
+.clock-container {
+    text-align: center;
+    padding: 30px 40px;
+    border-radius: 20px;
+    background: #161b22;
+    box-shadow: 0 0 25px rgba(0, 255, 140, 0.3);
+}
+
+.clock {
+    font-size: 80px;
+    font-weight: bold;
+    color: #00ff8c;
+    text-shadow: 0 0 15px #00ff8c, 0 0 25px rgba(0,255,140,0.7);
+    margin-bottom: 30px;
+    letter-spacing: 5px;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 0 8px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.2s;
+}
+
+#startBtn { background: #238636; }
+#stopBtn  { background: #d73a49; }
+#resetBtn { background: #8250df; }
+
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.2);
+}
